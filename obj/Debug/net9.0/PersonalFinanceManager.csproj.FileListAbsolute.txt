@@ -1,0 +1,14 @@
+/Users/harishwar/Desktop/PersonalFinanceManager/bin/Debug/net9.0/PersonalFinanceManager
+/Users/harishwar/Desktop/PersonalFinanceManager/bin/Debug/net9.0/PersonalFinanceManager.deps.json
+/Users/harishwar/Desktop/PersonalFinanceManager/bin/Debug/net9.0/PersonalFinanceManager.runtimeconfig.json
+/Users/harishwar/Desktop/PersonalFinanceManager/bin/Debug/net9.0/PersonalFinanceManager.dll
+/Users/harishwar/Desktop/PersonalFinanceManager/bin/Debug/net9.0/PersonalFinanceManager.pdb
+/Users/harishwar/Desktop/PersonalFinanceManager/obj/Debug/net9.0/PersonalFinanceManager.GeneratedMSBuildEditorConfig.editorconfig
+/Users/harishwar/Desktop/PersonalFinanceManager/obj/Debug/net9.0/PersonalFinanceManager.AssemblyInfoInputs.cache
+/Users/harishwar/Desktop/PersonalFinanceManager/obj/Debug/net9.0/PersonalFinanceManager.AssemblyInfo.cs
+/Users/harishwar/Desktop/PersonalFinanceManager/obj/Debug/net9.0/PersonalFinanceManager.csproj.CoreCompileInputs.cache
+/Users/harishwar/Desktop/PersonalFinanceManager/obj/Debug/net9.0/PersonalFinanceManager.dll
+/Users/harishwar/Desktop/PersonalFinanceManager/obj/Debug/net9.0/refint/PersonalFinanceManager.dll
+/Users/harishwar/Desktop/PersonalFinanceManager/obj/Debug/net9.0/PersonalFinanceManager.pdb
+/Users/harishwar/Desktop/PersonalFinanceManager/obj/Debug/net9.0/PersonalFinanceManager.genruntimeconfig.cache
+/Users/harishwar/Desktop/PersonalFinanceManager/obj/Debug/net9.0/ref/PersonalFinanceManager.dll
